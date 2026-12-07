@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+env/
+/bin
+/include
+/lib
+
+# Model Weights & Caches
+weights/
+.cache/
+*.pth
+*.pt
+*.onnx
+
+# Databases and temporary test artifacts
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+facenn_db.pkl
+tests/test.db
+tests/*.jpg
+tests/v_img*.jpg
+benchmark_output.txt
+*.tmp
+
+# Editor & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
