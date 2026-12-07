@@ -14,6 +14,7 @@ from facenn.models.arcface import ArcFace
 from facenn.models.buffalo_l import Buffalo_L
 from facenn.models.edgeface import EdgeFace
 from facenn.models.facenet import FaceNet
+from facenn.models.lvface import LVFace, LVFaceB, LVFaceL, LVFaceS, LVFaceT
 from facenn.models.mobilefacenet import MobileFaceNet, MobileFaceNetV2
 from facenn.models.sface import SFace
 from facenn.models.vggface import VGGFace
@@ -41,6 +42,11 @@ class Facenn:
         "EdgeFace": EdgeFace,
         "Buffalo_L": Buffalo_L,
         "VGG-Face": VGGFace,
+        "LVFace": LVFace,
+        "LVFace-T": LVFaceT,
+        "LVFace-S": LVFaceS,
+        "LVFace-B": LVFaceB,
+        "LVFace-L": LVFaceL,
     }
 
     DETECTORS = {
@@ -161,7 +167,7 @@ class Facenn:
         # Avoid GPU/MPS roundtrip when model runs on ONNX or OpenCV CPU
         use_torch_device = (
             getattr(model, "backend", "torch") == "torch"
-            and not isinstance(model, (SFace, MobileFaceNet))
+            and not isinstance(model, (SFace, MobileFaceNet, LVFace))
         )
         tensor_in = torch.from_numpy(batch_np)
         if use_torch_device:

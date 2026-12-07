@@ -80,6 +80,7 @@ for face in faces:
 | Detection | `retinaface` | PyTorch (ResNet-50) | Dynamic | Box + 5 landmarks |
 | Detection | `opencv` / `haarcascade` | OpenCV Cascade | Dynamic | Box |
 | Recognition | `ArcFace` (default) | PyTorch (IR-SE-50) | 112x112 | 512-d embedding |
+| Recognition | `LVFace` (`LVFace-T`/`S`/`B`/`L`) | ONNX Runtime (ViT) | 112x112 | 512-d embedding |
 | Recognition | `SFace` | OpenCV DNN | 112x112 | 128-d embedding |
 | Recognition | `MobileFaceNet` | ONNX Runtime | 112x112 | 512-d embedding |
 | Recognition | `EdgeFace` | PyTorch Hub | 112x112 | 512-d embedding |

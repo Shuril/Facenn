@@ -10,6 +10,7 @@ Recognition models extract an L2-normalized embedding vector from an aligned fac
 | Model Name | Embedding Dimension | Input Resolution | Runtime / Backend | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | **ArcFace** | 512 | 112x112 | PyTorch | Default. High accuracy across diverse poses and lighting (IR-SE-50). |
+| **LVFace** (`LVFace-T`/`S`/`B`/`L`) | 512 | 112x112 | ONNX Runtime | Vision Transformer trained on Glint360K (ByteDance Research, ICCV 2025). |
 | **SFace** | 128 | 112x112 | OpenCV DNN | Ultra-lightweight (~38 MB), zero extra DL framework overhead. |
 | **MobileFaceNet** | 512 | 112x112 | ONNX Runtime | Lightweight (~13 MB), trained on WebFace600K. |
 | **EdgeFace** | 512 | 112x112 | PyTorch Hub | MobileViT architecture optimized for edge devices. |
